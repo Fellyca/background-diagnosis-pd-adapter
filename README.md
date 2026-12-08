@@ -1,5 +1,7 @@
 # Controlled Diagnosis of the Lab-to-Field Accuracy Drop in Few-Shot CLIP Adaptation for Plant Disease Classification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968884.svg)](https://doi.org/10.5281/zenodo.24968884)
+
 Plant disease classifiers trained on laboratory images (PlantVillage) lose accuracy on field images.
 This repository contains a controlled experiment that measures how much **background**, **lighting** and **scale** each
 contribute to that drop for few-shot PD-Adapter (reimplemented from Zhang et al., 2026) on three CLIP backbones.
@@ -170,6 +172,12 @@ and it corresponds to H2 in the manuscript and in this README. The most frequent
 - Bean is inconclusive because its SAM IoU is below 0.70, mainly because SAM often captures several leaflets of the compound bean leaf.
 - The reverse test uses field backgrounds obtained with SAM masks, so wrong-object errors may carry over.
 - The error analysis was coded by one rater on ViT-L/14 only.
+
+## Citation and license
+
+The archived version of this repository is available on Zenodo at https://doi.org/10.5281/zenodo.24968884 (v1.0.0).
+The DOI https://doi.org/10.5281/zenodo.24968883 always resolves to the latest version.
+The repository is released under the MIT License (see `LICENSE`).
 
 ## References
 
