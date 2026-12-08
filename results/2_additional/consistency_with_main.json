@@ -1,0 +1,17 @@
+{
+  "ViT-L/14": {
+    "kecocokan_prediksi_min": 1.0,
+    "kecocokan_prediksi_rata": 1.0,
+    "selisih_teks": 0.0
+  },
+  "ViT-B/16": {
+    "kecocokan_prediksi_min": 1.0,
+    "kecocokan_prediksi_rata": 1.0,
+    "selisih_teks": 0.0
+  },
+  "BioCLIP": {
+    "kecocokan_prediksi_min": 1.0,
+    "kecocokan_prediksi_rata": 1.0,
+    "selisih_teks": 0.0
+  }
+}

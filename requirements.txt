@@ -1,0 +1,16 @@
+# Tested with Python 3 and NVIDIA T4 GPUs.
+# open_clip_torch and optuna are also installed in the first notebook cell.
+torch
+torchvision
+open_clip_torch
+transformers
+datasets
+optuna
+numpy
+scipy
+pandas
+scikit-learn
+opencv-python
+Pillow
+matplotlib
+openpyxl

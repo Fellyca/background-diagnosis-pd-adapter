@@ -1,0 +1,18 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data and caches (not included, download from the original sources)
+data/
+outputs/
+.cache_hf/
+
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

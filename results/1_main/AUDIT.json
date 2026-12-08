@@ -1,0 +1,56 @@
+{
+  "file_ada": {
+    "h2_decision.json": true,
+    "h2_decision_rule_all_backbones.csv": true,
+    "h2_image_bootstrap.csv": true,
+    "paper_fidelity_check.csv": true,
+    "baseline_original.csv": true,
+    "attribution_vs_original.csv": true,
+    "contrasts.csv": true,
+    "background_effect_across_methods.csv": true,
+    "per_dataset.csv": true,
+    "per_class_k5n11.csv": true,
+    "reverse_test.csv": true,
+    "background_greenness.csv": true,
+    "mask_quality.csv": true,
+    "segmentation_failures.json": true,
+    "compute_cost.json": true,
+    "summary.json": true,
+    "annotation_iou.csv": true
+  },
+  "cache_untuk_notebook_tambahan": {
+    "store_ViT-L14.pkl": true,
+    "store_ViT-B16.pkl": true,
+    "store_BioCLIP.pkl": true,
+    "adapter_ViT-L14_s0.pt": true,
+    "adapter_ViT-L14_s1.pt": true,
+    "adapter_ViT-L14_s2.pt": true,
+    "adapter_ViT-L14_s3.pt": true,
+    "adapter_ViT-L14_s4.pt": true,
+    "adapter_ViT-B16_s0.pt": true,
+    "adapter_ViT-B16_s1.pt": true,
+    "adapter_ViT-B16_s2.pt": true,
+    "adapter_ViT-B16_s3.pt": true,
+    "adapter_ViT-B16_s4.pt": true,
+    "adapter_BioCLIP_s0.pt": true,
+    "adapter_BioCLIP_s1.pt": true,
+    "adapter_BioCLIP_s2.pt": true,
+    "adapter_BioCLIP_s3.pt": true,
+    "adapter_BioCLIP_s4.pt": true
+  },
+  "backbone": [
+    "ViT-L/14",
+    "ViT-B/16",
+    "BioCLIP"
+  ],
+  "bioclip_ada": true,
+  "gambar": [
+    "reverse_test_examples.png",
+    "variant_examples.png",
+    "h2_heatmap.png",
+    "segmenter_iou.png",
+    "contrast_forest.png",
+    "per_dataset_k5.png"
+  ],
+  "lengkap": true
+}

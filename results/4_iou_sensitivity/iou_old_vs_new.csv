@@ -1,0 +1,13 @@
+dataset,kandidat,iou,recall_daun,iou_lama,recall_daun_lama
+bean,grabcut,0.6923,0.9369,0.7542,0.877
+bean,hsv,0.2584,0.5083,0.302,0.5004
+bean,hsv_dilate,0.2726,0.655,0.3184,0.6532
+bean,sam,0.6167,0.8772,0.6472,0.8032
+pumpkin,grabcut,0.8395,0.8524,0.8433,0.8771
+pumpkin,hsv,0.3696,0.6349,0.347,0.6438
+pumpkin,hsv_dilate,0.4275,0.8045,0.403,0.8129
+pumpkin,sam,0.9138,0.9182,0.8517,0.9167
+rocole,grabcut,0.7002,0.7521,0.6943,0.7305
+rocole,hsv,0.3585,0.7161,0.3725,0.717
+rocole,hsv_dilate,0.3403,0.9167,0.3569,0.9109
+rocole,sam,0.7466,0.8323,0.7263,0.7921

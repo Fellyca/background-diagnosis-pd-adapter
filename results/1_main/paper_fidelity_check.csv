@@ -1,0 +1,16 @@
+backbone,uji,paper,kami,sd_seed,per_seed,zeroshot,n_uji,ci95
+ViT-L/14,PlantVillage 38 kelas 16-shot,94.26,86.7576,1.8169,"[83.83, 88.4, 86.85, 86.58, 88.13]",22.5074,3741.0,
+ViT-L/14,lapangan 5 kelas 1-shot,66.91,76.4373,,,,,1.9322
+ViT-L/14,lapangan 5 kelas 16-shot,84.56,86.6267,,,,,1.3668
+ViT-L/14,lapangan 11 kelas 1-shot,48.79,56.4448,,,,,0.9912
+ViT-L/14,lapangan 11 kelas 16-shot,64.82,72.8958,,,,,0.5991
+ViT-B/16,PlantVillage 38 kelas 16-shot,,80.1711,4.9287,"[81.32, 83.08, 79.87, 71.96, 84.63]",15.691,3741.0,
+ViT-B/16,lapangan 5 kelas 1-shot,,74.096,,,,,1.8763
+ViT-B/16,lapangan 5 kelas 16-shot,,86.2533,,,,,1.3347
+ViT-B/16,lapangan 11 kelas 1-shot,,53.0885,,,,,0.9103
+ViT-B/16,lapangan 11 kelas 16-shot,,72.4,,,,,0.5218
+BioCLIP,PlantVillage 38 kelas 16-shot,,92.232,0.7595,"[92.06, 91.42, 93.21, 91.66, 92.81]",22.9083,3741.0,
+BioCLIP,lapangan 5 kelas 1-shot,,69.696,,,,,2.0826
+BioCLIP,lapangan 5 kelas 16-shot,,82.952,,,,,1.2451
+BioCLIP,lapangan 11 kelas 1-shot,,47.4921,,,,,0.8947
+BioCLIP,lapangan 11 kelas 16-shot,,67.9333,,,,,0.5771

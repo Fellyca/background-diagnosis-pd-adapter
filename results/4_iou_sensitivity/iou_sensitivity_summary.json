@@ -1,0 +1,115 @@
+{
+  "A_iou": {
+    "folder_anotasi": "annotations/field",
+    "jumlah_anotasi": 90,
+    "sumber_masker_kandidat": {
+      "output_notebook_1": 360
+    },
+    "iou_rata_per_kandidat": {
+      "grabcut": 0.744,
+      "hsv": 0.3289,
+      "hsv_dilate": 0.3468,
+      "sam": 0.759
+    },
+    "segmenter_menurut_aturan": "sam",
+    "segmenter_dikunci": "sam",
+    "iou_sam_per_dataset_baru": {
+      "bean": 0.6167,
+      "pumpkin": 0.9138,
+      "rocole": 0.7466
+    },
+    "iou_sam_per_dataset_lama": {
+      "bean": 0.647,
+      "pumpkin": 0.852,
+      "rocole": 0.726
+    },
+    "dataset_tidak_konklusif_baru": [
+      "bean"
+    ],
+    "dataset_tidak_konklusif_lama": [
+      "bean"
+    ],
+    "aturan": "tidak konklusif bila gagal segmentasi > 20% atau IoU SAM < 0.7"
+  },
+  "B_sensitivitas": {
+    "jumlah_gambar": {
+      "ViT-L/14": {
+        "penuh": 4765,
+        "masker_valid": 4528
+      },
+      "ViT-B/16": {
+        "penuh": 4765,
+        "masker_valid": 4528
+      },
+      "BioCLIP": {
+        "penuh": 4765,
+        "masker_valid": 4528
+      }
+    },
+    "h2_sel_lulus": {
+      "BioCLIP|masker_valid": 12,
+      "BioCLIP|penuh": 12,
+      "ViT-B/16|masker_valid": 12,
+      "ViT-B/16|penuh": 12,
+      "ViT-L/14|masker_valid": 12,
+      "ViT-L/14|penuh": 12
+    },
+    "h2_selisih_rentang": {
+      "BioCLIP|masker_valid": [
+        11.68,
+        14.44
+      ],
+      "BioCLIP|penuh": [
+        11.41,
+        14.09
+      ],
+      "ViT-B/16|masker_valid": [
+        10.54,
+        14.77
+      ],
+      "ViT-B/16|penuh": [
+        10.09,
+        14.19
+      ],
+      "ViT-L/14|masker_valid": [
+        8.69,
+        13.44
+      ],
+      "ViT-L/14|penuh": [
+        8.47,
+        13.04
+      ]
+    },
+    "h1_latar_terbesar": {
+      "ViT-L/14|penuh": true,
+      "ViT-L/14|masker_valid": true,
+      "ViT-B/16|penuh": true,
+      "ViT-B/16|masker_valid": true,
+      "BioCLIP|penuh": true,
+      "BioCLIP|masker_valid": true
+    },
+    "arah_kontras_sama": {
+      "ViT-L/14": false,
+      "ViT-B/16": true,
+      "BioCLIP": true
+    }
+  },
+  "C_pv30": {
+    "manifest": "annotations/plantvillage/manifest_30.csv",
+    "folder_masker": "annotations/plantvillage",
+    "jumlah_baris_manifest": 30,
+    "jumlah_anotasi_valid": 30,
+    "jumlah_wajib": 30,
+    "status": {
+      "OK": 30
+    },
+    "iou_rata": 0.7504216976443382,
+    "iou_median": 0.804120859993073,
+    "jumlah_iou_di_bawah_batas": 10,
+    "recall_daun_rata": 0.9658801452345763,
+    "presisi_daun_rata": 0.7780195446753955,
+    "kriteria_iou_min": 0.7,
+    "kriteria_recall_min": 0.9,
+    "lulus_kualitas_masker": true
+  }
+}

@@ -1,0 +1,46 @@
+backbone,metode,kontras,selisih,ci_lo,ci_hi
+ViT-L/14,pdadapter,masker SAM vs kontrol acak,11.6321,10.9854,12.3091
+ViT-L/14,pdadapter,masker SAM vs asli,-8.0044,-8.5885,-7.3687
+ViT-L/14,pdadapter,masker diperlebar vs kontrol acak,6.2667,5.6855,6.9071
+ViT-L/14,zeroshot,masker SAM vs kontrol acak,8.5438,7.3938,9.7737
+ViT-L/14,zeroshot,masker SAM vs asli,-8.1528,-9.266,-6.9937
+ViT-L/14,zeroshot,masker diperlebar vs kontrol acak,6.091,4.9653,7.2491
+ViT-L/14,tip_1.0,masker SAM vs kontrol acak,10.1069,9.0956,11.1144
+ViT-L/14,tip_1.0,masker SAM vs asli,-9.8354,-10.8576,-8.8287
+ViT-L/14,tip_1.0,masker diperlebar vs kontrol acak,8.1521,7.2032,9.1233
+ViT-L/14,tip_5.0,masker SAM vs kontrol acak,9.3472,8.6004,10.085
+ViT-L/14,tip_5.0,masker SAM vs asli,-12.1514,-12.984,-11.3508
+ViT-L/14,tip_5.0,masker diperlebar vs kontrol acak,6.7715,6.0242,7.531
+ViT-L/14,linprobe,masker SAM vs kontrol acak,10.091,9.4539,10.7357
+ViT-L/14,linprobe,masker SAM vs asli,-10.4396,-11.1762,-9.6959
+ViT-L/14,linprobe,masker diperlebar vs kontrol acak,4.9,4.3004,5.5469
+ViT-B/16,pdadapter,masker SAM vs kontrol acak,12.7574,12.092,13.4206
+ViT-B/16,pdadapter,masker SAM vs asli,-8.9886,-9.6148,-8.3796
+ViT-B/16,pdadapter,masker diperlebar vs kontrol acak,7.7825,7.1823,8.4285
+ViT-B/16,zeroshot,masker SAM vs kontrol acak,6.4007,5.4772,7.2326
+ViT-B/16,zeroshot,masker SAM vs asli,-0.1771,-1.328,0.9232
+ViT-B/16,zeroshot,masker diperlebar vs kontrol acak,3.3354,2.5577,4.1814
+ViT-B/16,tip_1.0,masker SAM vs kontrol acak,10.8333,10.0608,11.6233
+ViT-B/16,tip_1.0,masker SAM vs asli,-4.9319,-5.9536,-3.9266
+ViT-B/16,tip_1.0,masker diperlebar vs kontrol acak,6.85,6.1222,7.5902
+ViT-B/16,tip_5.0,masker SAM vs kontrol acak,10.1715,9.4514,10.8905
+ViT-B/16,tip_5.0,masker SAM vs asli,-11.7486,-12.6076,-10.909
+ViT-B/16,tip_5.0,masker diperlebar vs kontrol acak,5.2521,4.5877,5.9048
+ViT-B/16,linprobe,masker SAM vs kontrol acak,10.1021,9.4695,10.766
+ViT-B/16,linprobe,masker SAM vs asli,-11.7069,-12.4009,-10.9995
+ViT-B/16,linprobe,masker diperlebar vs kontrol acak,3.8764,3.2528,4.4986
+BioCLIP,pdadapter,masker SAM vs kontrol acak,12.8557,12.2126,13.5385
+BioCLIP,pdadapter,masker SAM vs asli,-6.5767,-7.2419,-5.9456
+BioCLIP,pdadapter,masker diperlebar vs kontrol acak,7.5393,6.8996,8.1882
+BioCLIP,zeroshot,masker SAM vs kontrol acak,6.3715,5.2122,7.557
+BioCLIP,zeroshot,masker SAM vs asli,-7.7813,-8.9255,-6.5537
+BioCLIP,zeroshot,masker diperlebar vs kontrol acak,3.2,2.0519,4.3401
+BioCLIP,tip_1.0,masker SAM vs kontrol acak,7.9188,6.7206,9.054
+BioCLIP,tip_1.0,masker SAM vs asli,-7.6556,-8.7686,-6.4953
+BioCLIP,tip_1.0,masker diperlebar vs kontrol acak,4.7583,3.6087,5.8967
+BioCLIP,tip_5.0,masker SAM vs kontrol acak,11.3139,10.2145,12.3517
+BioCLIP,tip_5.0,masker SAM vs asli,-4.4132,-5.4267,-3.3643
+BioCLIP,tip_5.0,masker diperlebar vs kontrol acak,7.6083,6.5367,8.6246
+BioCLIP,linprobe,masker SAM vs kontrol acak,9.1694,8.5769,9.7754
+BioCLIP,linprobe,masker SAM vs asli,-8.2167,-8.8271,-7.6004
+BioCLIP,linprobe,masker diperlebar vs kontrol acak,4.3653,3.8243,4.9375

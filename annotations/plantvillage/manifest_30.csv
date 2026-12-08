@@ -1,0 +1,31 @@
+indeks,nama_kelas,original,mask_fraction
+10440,Strawberry___healthy,data/plantvillage/color/Strawberry___healthy/4beddcd4-6c36-4e8e-9ec6-34bcd7d9d11e___RS_HL 4623.JPG,0.6123504638671875
+5991,Orange___Haunglongbing_(Citrus_greening),data/plantvillage/color/Orange___Haunglongbing_(Citrus_greening)/24c68ea1-cf83-428d-ba67-6e55c49835a3___CREC_HLB 4146.JPG,0.6591796875
+6679,Peach___healthy,data/plantvillage/color/Peach___healthy/02e47796-808b-449e-bbba-f6e0262fa589___Rutg._HL 3714.JPG,0.59283447265625
+4660,Grape___Black_rot,data/plantvillage/color/Grape___Black_rot/10101516-c385-4a77-9abd-38ec4fa98085___FAM_B.Rot 0712.JPG,0.5907745361328125
+2279,Cherry_(including_sour)___healthy,data/plantvillage/color/Cherry_(including_sour)___healthy/dc8ada8f-338c-4428-8878-b3d91f038374___JR_HL 9545.JPG,0.40313720703125
+11292,Tomato___Early_blight,data/plantvillage/color/Tomato___Early_blight/0f12e22b-49a9-4d9a-84bc-76bb86ed2a14___RS_Erly.B 9572.JPG,0.7786712646484375
+6642,Peach___Bacterial_spot,data/plantvillage/color/Peach___Bacterial_spot/8a5019d7-d58d-4079-91c4-d36123972762___Rutg._Bact.S 1780.JPG,0.7764129638671875
+3282,Corn_(maize)___Common_rust_,data/plantvillage/color/Corn_(maize)___Common_rust_/RS_Rust 2286.JPG,0.63409423828125
+4681,Grape___Esca_(Black_Measles),data/plantvillage/color/Grape___Esca_(Black_Measles)/50c483b5-9101-4190-86a0-c34938b194eb___FAM_B.Msls 3975.JPG,0.4591064453125
+1161,Apple___healthy,data/plantvillage/color/Apple___healthy/9ac93ab7-5e33-46f3-9db7-008edcf15f30___RS_HL 5787.JPG,0.590301513671875
+8504,Potato___Late_blight,data/plantvillage/color/Potato___Late_blight/df60df5b-a619-4b38-926d-6372c0f6329a___RS_LB 5308.JPG,0.6927642822265625
+7495,"Pepper,_bell___healthy","data/plantvillage/color/Pepper,_bell___healthy/337c9b27-d3a4-4e15-b61d-0ff21f717a45___JR_HL 7943.JPG",0.722320556640625
+484,Apple___Black_rot,data/plantvillage/color/Apple___Black_rot/7e9d57ad-9e61-49f8-841c-c49b8aa1c1e1___JR_FrgE.S 8786.JPG,0.433074951171875
+10809,Tomato___Bacterial_spot,data/plantvillage/color/Tomato___Bacterial_spot/d903df67-fe54-4892-be62-1db1a8bbe6d2___GCREC_Bact.Sp 5942.JPG,0.51837158203125
+13061,Tomato___Spider_mites Two-spotted_spider_mite,data/plantvillage/color/Tomato___Spider_mites Two-spotted_spider_mite/329e5281-32c7-486b-86bc-1333ace123d0___Com.G_SpM_FL 1327.JPG,0.5372314453125
+8032,Potato___Early_blight,data/plantvillage/color/Potato___Early_blight/a601dd4d-4e81-4327-9e4e-fd19262a1306___RS_Early.B 8265.JPG,0.58734130859375
+911,Apple___Cedar_apple_rust,data/plantvillage/color/Apple___Cedar_apple_rust/743ddf7b-a620-436d-b69b-125044a0d9fc___FREC_C.Rust 0037.JPG,0.607208251953125
+12321,Tomato___Leaf_Mold,data/plantvillage/color/Tomato___Leaf_Mold/f456169c-83b5-4fd6-8c0a-41f36fb23ac7___Crnl_L.Mold 6693.JPG,0.4102325439453125
+11730,Tomato___Late_blight,data/plantvillage/color/Tomato___Late_blight/427af7ac-5593-4c8e-9a10-44978c009612___RS_Late.B 5452.JPG,0.6169586181640625
+9313,Soybean___healthy,data/plantvillage/color/Soybean___healthy/eda96839-51ec-4101-b2a3-1c5d7ee248ec___RS_HL 5905.JPG,0.7653961181640625
+14675,Tomato___healthy,data/plantvillage/color/Tomato___healthy/2b6c6705-59ce-4afe-8ad1-62a367ea10e0___RS_HL 9994.JPG,0.525665283203125
+9681,Squash___Powdery_mildew,data/plantvillage/color/Squash___Powdery_mildew/a23a9dfe-ba62-42ff-b605-7992104746c0___UMD_Powd.M 0061.JPG,0.566802978515625
+9113,Raspberry___healthy,data/plantvillage/color/Raspberry___healthy/dce0c748-05c2-404c-8c3e-59cb3e64e5dd___Mary_HL 9328.JPG,0.65240478515625
+3916,Corn_(maize)___healthy,data/plantvillage/color/Corn_(maize)___healthy/d68393c8-5c76-43cb-90a7-32e7b7e423b6___R.S_HL 0602 copy 2.jpg,0.37567138671875
+13244,Tomato___Target_Spot,data/plantvillage/color/Tomato___Target_Spot/89e3fc22-17bc-469b-8443-ffb4ed9a0c2f___Com.G_TgS_FL 8168.JPG,0.4661712646484375
+3000,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,data/plantvillage/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/dfe650bb-d16a-47ed-85d2-25abcbd0f152___RS_GLSp 4612.JPG,0.6958770751953125
+395,Apple___Apple_scab,data/plantvillage/color/Apple___Apple_scab/0631708e-5bac-4611-8ff9-6d5ee87ce3b3___FREC_Scab 3252.JPG,0.568511962890625
+8770,Potato___healthy,data/plantvillage/color/Potato___healthy/de9a8669-d437-40f0-aa56-fe2d8276a1e0___RS_HL 1910.JPG,0.5775909423828125
+5179,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),data/plantvillage/color/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/279adf51-210b-43af-956a-453828159707___FAM_L.Blight 3659.JPG,0.688690185546875
+13768,Tomato___Tomato_Yellow_Leaf_Curl_Virus,data/plantvillage/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/c93faa39-15d1-4a73-98d5-40b0a897a893___YLCV_NREC 2913.JPG,0.391632080078125

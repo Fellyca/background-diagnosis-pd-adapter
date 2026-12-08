@@ -1,0 +1,775 @@
+{
+  "putusan_H1": {
+    "H1_bertahan": true,
+    "per_backbone": {
+      "ViT-L/14": {
+        "sel_lulus": 12,
+        "dari": 12,
+        "arah": 1.0,
+        "bertahan": true,
+        "k5": [
+          [
+            5,
+            10.41,
+            true
+          ],
+          [
+            11,
+            12.98,
+            true
+          ]
+        ]
+      },
+      "ViT-B/16": {
+        "sel_lulus": 12,
+        "dari": 12,
+        "arah": 1.0,
+        "bertahan": true,
+        "k5": [
+          [
+            5,
+            12.11,
+            true
+          ],
+          [
+            11,
+            14.19,
+            true
+          ]
+        ]
+      },
+      "BioCLIP": {
+        "sel_lulus": 12,
+        "dari": 12,
+        "arah": 1.0,
+        "bertahan": true,
+        "k5": [
+          [
+            5,
+            12.63,
+            true
+          ],
+          [
+            11,
+            14.09,
+            true
+          ]
+        ]
+      }
+    },
+    "segmenter_utama": "sam",
+    "segmenter_menurut_aturan": "sam",
+    "iou_segmenter_utama": {
+      "bean": 0.647,
+      "pumpkin": 0.852,
+      "rocole": 0.726
+    },
+    "dataset_tidak_konklusif": [
+      "bean"
+    ],
+    "sensitivitas_segmenter": [
+      {
+        "backbone": "ViT-L/14",
+        "segmenter": "hsv",
+        "sel_lulus": 10
+      },
+      {
+        "backbone": "ViT-L/14",
+        "segmenter": "hsv_dilate",
+        "sel_lulus": 10
+      },
+      {
+        "backbone": "ViT-L/14",
+        "segmenter": "grabcut",
+        "sel_lulus": 12
+      },
+      {
+        "backbone": "ViT-L/14",
+        "segmenter": "sam",
+        "sel_lulus": 12
+      },
+      {
+        "backbone": "ViT-B/16",
+        "segmenter": "hsv",
+        "sel_lulus": 12
+      },
+      {
+        "backbone": "ViT-B/16",
+        "segmenter": "hsv_dilate",
+        "sel_lulus": 9
+      },
+      {
+        "backbone": "ViT-B/16",
+        "segmenter": "grabcut",
+        "sel_lulus": 12
+      },
+      {
+        "backbone": "ViT-B/16",
+        "segmenter": "sam",
+        "sel_lulus": 12
+      },
+      {
+        "backbone": "BioCLIP",
+        "segmenter": "hsv",
+        "sel_lulus": 0
+      },
+      {
+        "backbone": "BioCLIP",
+        "segmenter": "hsv_dilate",
+        "sel_lulus": 0
+      },
+      {
+        "backbone": "BioCLIP",
+        "segmenter": "grabcut",
+        "sel_lulus": 12
+      },
+      {
+        "backbone": "BioCLIP",
+        "segmenter": "sam",
+        "sel_lulus": 12
+      }
+    ],
+    "catatan": "BioCLIP adalah replikasi, bukan penentu H1. Segmenter lain hanya sensitivitas."
+  },
+  "adapter": {
+    "ViT-L/14": {
+      "parameter_terlatih": 494912,
+      "selisih_numpy_vs_pytorch": 2.6769003930171564e-08
+    },
+    "ViT-B/16": {
+      "parameter_terlatih": 330048,
+      "selisih_numpy_vs_pytorch": 7.084912589938597e-08
+    },
+    "BioCLIP": {
+      "parameter_terlatih": 330048,
+      "selisih_numpy_vs_pytorch": 5.775510897310099e-08
+    }
+  },
+  "kesetiaan_paper": [
+    {
+      "backbone": "ViT-L/14",
+      "uji": "PlantVillage 38 kelas 16-shot",
+      "paper": 94.26,
+      "kami": 86.75755145682972,
+      "sd_seed": 1.8168701050849267,
+      "per_seed": [
+        83.83,
+        88.4,
+        86.85,
+        86.58,
+        88.13
+      ],
+      "zeroshot": 22.507350975674953,
+      "n_uji": 3741
+    },
+    {
+      "backbone": "ViT-L/14",
+      "uji": "lapangan 5 kelas 1-shot",
+      "paper": 66.91,
+      "kami": 76.43733362436295,
+      "ci95": 1.9321557169939532
+    },
+    {
+      "backbone": "ViT-L/14",
+      "uji": "lapangan 5 kelas 16-shot",
+      "paper": 84.56,
+      "kami": 86.62666682839394,
+      "ci95": 1.366842929823884
+    },
+    {
+      "backbone": "ViT-L/14",
+      "uji": "lapangan 11 kelas 1-shot",
+      "paper": 48.79,
+      "kami": 56.44484888378419,
+      "ci95": 0.9912111720467742
+    },
+    {
+      "backbone": "ViT-L/14",
+      "uji": "lapangan 11 kelas 16-shot",
+      "paper": 64.82,
+      "kami": 72.89575788739955,
+      "ci95": 0.599052247481658
+    },
+    {
+      "backbone": "ViT-B/16",
+      "uji": "PlantVillage 38 kelas 16-shot",
+      "paper": null,
+      "kami": 80.17107725207163,
+      "sd_seed": 4.928716825006951,
+      "per_seed": [
+        81.32,
+        83.08,
+        79.87,
+        71.96,
+        84.63
+      ],
+      "zeroshot": 15.690991713445603,
+      "n_uji": 3741
+    },
+    {
+      "backbone": "ViT-B/16",
+      "uji": "lapangan 5 kelas 1-shot",
+      "paper": null,
+      "kami": 74.09600029786428,
+      "ci95": 1.8763229534559653
+    },
+    {
+      "backbone": "ViT-B/16",
+      "uji": "lapangan 5 kelas 16-shot",
+      "paper": null,
+      "kami": 86.25333351353804,
+      "ci95": 1.3347058700465062
+    },
+    {
+      "backbone": "ViT-B/16",
+      "uji": "lapangan 11 kelas 1-shot",
+      "paper": null,
+      "kami": 53.088485246354885,
+      "ci95": 0.9103421725233757
+    },
+    {
+      "backbone": "ViT-B/16",
+      "uji": "lapangan 11 kelas 16-shot",
+      "paper": null,
+      "kami": 72.400000310486,
+      "ci95": 0.5217686069661724
+    },
+    {
+      "backbone": "BioCLIP",
+      "uji": "PlantVillage 38 kelas 16-shot",
+      "paper": null,
+      "kami": 92.23202352312217,
+      "sd_seed": 0.759503479875002,
+      "per_seed": [
+        92.06,
+        91.42,
+        93.21,
+        91.66,
+        92.81
+      ],
+      "zeroshot": 22.908313285217858,
+      "n_uji": 3741
+    },
+    {
+      "backbone": "BioCLIP",
+      "uji": "lapangan 5 kelas 1-shot",
+      "paper": null,
+      "kami": 69.69600035369396,
+      "ci95": 2.082561385321319
+    },
+    {
+      "backbone": "BioCLIP",
+      "uji": "lapangan 5 kelas 16-shot",
+      "paper": null,
+      "kami": 82.95200022558373,
+      "ci95": 1.245099046368268
+    },
+    {
+      "backbone": "BioCLIP",
+      "uji": "lapangan 11 kelas 1-shot",
+      "paper": null,
+      "kami": 47.492121647704735,
+      "ci95": 0.8947185429656755
+    },
+    {
+      "backbone": "BioCLIP",
+      "uji": "lapangan 11 kelas 16-shot",
+      "paper": null,
+      "kami": 67.93333370830074,
+      "ci95": 0.5770786869001825
+    }
+  ],
+  "arah_balik": [
+    {
+      "backbone": "ViT-L/14",
+      "metode": "pdadapter",
+      "n_gambar": 1888,
+      "akurasi_pv_asli": "86.85381",
+      "akurasi_pv_di_abu": "78.294495",
+      "akurasi_pv_di_lapangan": "51.239407",
+      "akurasi_pv_di_lapangan_kabur": "70.41313",
+      "latar_lapangan_vs_abu": -27.06,
+      "latar_lapangan_vs_abu_ci": "[-28.7, -25.5]",
+      "abu_vs_asli": -8.56,
+      "abu_vs_asli_ci": "[-9.8, -7.3]",
+      "kabur_vs_abu": -7.88,
+      "kabur_vs_abu_ci": "[-9.0, -6.7]",
+      "lapangan_vs_asli": -35.61,
+      "lapangan_vs_asli_ci": "[-37.4, -34.0]"
+    },
+    {
+      "backbone": "ViT-L/14",
+      "metode": "zeroshot",
+      "n_gambar": 1888,
+      "akurasi_pv_asli": "21.451271",
+      "akurasi_pv_di_abu": "20.180086",
+      "akurasi_pv_di_lapangan": "15.519068",
+      "akurasi_pv_di_lapangan_kabur": "20.974577",
+      "latar_lapangan_vs_abu": -4.66,
+      "latar_lapangan_vs_abu_ci": "[-6.2, -3.0]",
+      "abu_vs_asli": -1.27,
+      "abu_vs_asli_ci": "[-2.8, 0.4]",
+      "kabur_vs_abu": 0.79,
+      "kabur_vs_abu_ci": "[-0.5, 2.1]",
+      "lapangan_vs_asli": -5.93,
+      "lapangan_vs_asli_ci": "[-7.7, -4.1]"
+    },
+    {
+      "backbone": "ViT-B/16",
+      "metode": "pdadapter",
+      "n_gambar": 1888,
+      "akurasi_pv_asli": "79.957634",
+      "akurasi_pv_di_abu": "69.45974",
+      "akurasi_pv_di_lapangan": "41.48305",
+      "akurasi_pv_di_lapangan_kabur": "56.292374",
+      "latar_lapangan_vs_abu": -27.98,
+      "latar_lapangan_vs_abu_ci": "[-29.7, -26.3]",
+      "abu_vs_asli": -10.5,
+      "abu_vs_asli_ci": "[-12.0, -9.0]",
+      "kabur_vs_abu": -13.17,
+      "kabur_vs_abu_ci": "[-14.5, -11.8]",
+      "lapangan_vs_asli": -38.47,
+      "lapangan_vs_asli_ci": "[-40.5, -36.6]"
+    },
+    {
+      "backbone": "ViT-B/16",
+      "metode": "zeroshot",
+      "n_gambar": 1888,
+      "akurasi_pv_asli": "15.307203",
+      "akurasi_pv_di_abu": "10.434322",
+      "akurasi_pv_di_lapangan": "8.156779",
+      "akurasi_pv_di_lapangan_kabur": "10.487288",
+      "latar_lapangan_vs_abu": -2.28,
+      "latar_lapangan_vs_abu_ci": "[-3.5, -1.0]",
+      "abu_vs_asli": -4.87,
+      "abu_vs_asli_ci": "[-6.3, -3.5]",
+      "kabur_vs_abu": 0.05,
+      "kabur_vs_abu_ci": "[-1.1, 1.2]",
+      "lapangan_vs_asli": -7.15,
+      "lapangan_vs_asli_ci": "[-8.5, -5.7]"
+    },
+    {
+      "backbone": "BioCLIP",
+      "metode": "pdadapter",
+      "n_gambar": 1888,
+      "akurasi_pv_asli": "92.319916",
+      "akurasi_pv_di_abu": "77.60593",
+      "akurasi_pv_di_lapangan": "60.51907",
+      "akurasi_pv_di_lapangan_kabur": "71.875",
+      "latar_lapangan_vs_abu": -17.09,
+      "latar_lapangan_vs_abu_ci": "[-18.7, -15.4]",
+      "abu_vs_asli": -14.71,
+      "abu_vs_asli_ci": "[-16.0, -13.4]",
+      "kabur_vs_abu": -5.73,
+      "kabur_vs_abu_ci": "[-7.1, -4.4]",
+      "lapangan_vs_asli": -31.8,
+      "lapangan_vs_asli_ci": "[-33.5, -30.2]"
+    },
+    {
+      "backbone": "BioCLIP",
+      "metode": "zeroshot",
+      "n_gambar": 1888,
+      "akurasi_pv_asli": "22.457626",
+      "akurasi_pv_di_abu": "15.783898",
+      "akurasi_pv_di_lapangan": "11.864407",
+      "akurasi_pv_di_lapangan_kabur": "14.141949",
+      "latar_lapangan_vs_abu": -3.92,
+      "latar_lapangan_vs_abu_ci": "[-5.6, -2.2]",
+      "abu_vs_asli": -6.67,
+      "abu_vs_asli_ci": "[-8.6, -4.9]",
+      "kabur_vs_abu": -1.64,
+      "kabur_vs_abu_ci": "[-3.2, 0.0]",
+      "lapangan_vs_asli": -10.59,
+      "lapangan_vs_asli_ci": "[-12.6, -8.6]"
+    }
+  ],
+  "per_backbone": {
+    "ViT-L/14": {
+      "h1_sel_lulus_bootstrap": 12,
+      "h1_selisih_min": 8.466666651964188,
+      "h1_selisih_maks": 13.036666718622048,
+      "kontras": {
+        "H1 masker SAM vs kontrol acak": [
+          11.63,
+          10.99,
+          12.31,
+          0.009
+        ],
+        "Masker SAM vs asli": [
+          -8.0,
+          -8.59,
+          -7.37,
+          0.0
+        ],
+        "F1 masker diperlebar vs asli": [
+          -6.67,
+          -7.2,
+          -6.12,
+          0.0
+        ],
+        "F1 masker diperlebar vs masker SAM": [
+          1.34,
+          0.92,
+          1.75,
+          0.009
+        ],
+        "F1 masker diperlebar vs kontrol acak": [
+          6.27,
+          5.69,
+          6.91,
+          0.009
+        ],
+        "F2 isian warna PlantVillage vs isian abu-abu": [
+          -0.0,
+          -0.13,
+          0.12,
+          1.0
+        ],
+        "F2 isian PlantVillage vs kontrol acak": [
+          11.47,
+          10.79,
+          12.13,
+          0.009
+        ],
+        "F3 latar kabur vs asli": [
+          -7.07,
+          -7.65,
+          -6.48,
+          0.0
+        ],
+        "F3 latar kabur vs kontrol acak": [
+          12.39,
+          11.73,
+          13.09,
+          0.009
+        ],
+        "F4 latar saja vs peluang 1/N": [
+          34.82,
+          34.22,
+          35.43,
+          0.009
+        ],
+        "F4 latar saja vs masker SAM": [
+          -18.02,
+          -18.84,
+          -17.22,
+          0.0
+        ],
+        "F5 potong ke daun vs asli": [
+          -0.03,
+          -0.28,
+          0.21,
+          1.0
+        ],
+        "Cahaya luminansi vs asli": [
+          -0.68,
+          -0.89,
+          -0.48,
+          0.0
+        ],
+        "Cahaya CLAHE vs asli": [
+          -2.87,
+          -3.32,
+          -2.41,
+          0.0
+        ],
+        "Potong tengah 70% vs asli": [
+          -0.67,
+          -1.1,
+          -0.26,
+          0.012
+        ],
+        "Perkecil 70% vs asli": [
+          -2.36,
+          -2.77,
+          -1.95,
+          0.0
+        ]
+      },
+      "spearman_luas_daun": {
+        "backbone": "ViT-L/14",
+        "spearman_rho": 0.08941480626582625,
+        "p": 6.29023371169944e-10
+      },
+      "hijau_latar": {
+        "backbone": "ViT-L/14",
+        "n_gambar": 4528,
+        "rho_hijau_vs_rugi_masker": 0.08473130885582825,
+        "p1": 1.1277610958910387e-08,
+        "rho_hijau_vs_info_latar_saja": -0.02858561382268748,
+        "p2": 0.054429863264512046,
+        "koef_hijau_rugi_masker_per_0.1": [
+          -0.535,
+          -0.819,
+          -0.222
+        ],
+        "koef_hijau_info_latar_saja_per_0.1": [
+          1.249,
+          0.91,
+          1.56
+        ],
+        "rho_bean": 0.023,
+        "rho_pumpkin": 0.149,
+        "rho_rocole": -0.086
+      }
+    },
+    "ViT-B/16": {
+      "h1_sel_lulus_bootstrap": 12,
+      "h1_selisih_min": 10.090666652719179,
+      "h1_selisih_maks": 14.192727320212306,
+      "kontras": {
+        "H1 masker SAM vs kontrol acak": [
+          12.76,
+          12.09,
+          13.42,
+          0.009
+        ],
+        "Masker SAM vs asli": [
+          -8.99,
+          -9.61,
+          -8.38,
+          0.0
+        ],
+        "F1 masker diperlebar vs asli": [
+          -9.25,
+          -9.84,
+          -8.66,
+          0.0
+        ],
+        "F1 masker diperlebar vs masker SAM": [
+          -0.26,
+          -0.69,
+          0.15,
+          0.2339
+        ],
+        "F1 masker diperlebar vs kontrol acak": [
+          7.78,
+          7.18,
+          8.43,
+          0.009
+        ],
+        "F2 isian warna PlantVillage vs isian abu-abu": [
+          0.15,
+          0.02,
+          0.28,
+          0.046
+        ],
+        "F2 isian PlantVillage vs kontrol acak": [
+          13.81,
+          13.12,
+          14.45,
+          0.009
+        ],
+        "F3 latar kabur vs asli": [
+          -9.74,
+          -10.37,
+          -9.14,
+          0.0
+        ],
+        "F3 latar kabur vs kontrol acak": [
+          10.54,
+          9.92,
+          11.18,
+          0.009
+        ],
+        "F4 latar saja vs peluang 1/N": [
+          34.4,
+          33.81,
+          35.05,
+          0.009
+        ],
+        "F4 latar saja vs masker SAM": [
+          -15.76,
+          -16.61,
+          -14.99,
+          0.0
+        ],
+        "F5 potong ke daun vs asli": [
+          -0.36,
+          -0.63,
+          -0.08,
+          0.039
+        ],
+        "Cahaya luminansi vs asli": [
+          -1.34,
+          -1.57,
+          -1.12,
+          0.0
+        ],
+        "Cahaya CLAHE vs asli": [
+          -4.65,
+          -5.1,
+          -4.21,
+          0.0
+        ],
+        "Potong tengah 70% vs asli": [
+          -0.58,
+          -1.02,
+          -0.17,
+          0.032
+        ],
+        "Perkecil 70% vs asli": [
+          -3.67,
+          -4.11,
+          -3.23,
+          0.0
+        ]
+      },
+      "spearman_luas_daun": {
+        "backbone": "ViT-B/16",
+        "spearman_rho": 0.14933514130930853,
+        "p": 3.6185809292451055e-25
+      },
+      "hijau_latar": {
+        "backbone": "ViT-B/16",
+        "n_gambar": 4528,
+        "rho_hijau_vs_rugi_masker": 0.12699322793608742,
+        "p1": 9.669090764517253e-18,
+        "rho_hijau_vs_info_latar_saja": -0.03612109774520244,
+        "p2": 0.015068614656959032,
+        "koef_hijau_rugi_masker_per_0.1": [
+          -0.557,
+          -0.862,
+          -0.211
+        ],
+        "koef_hijau_info_latar_saja_per_0.1": [
+          0.649,
+          0.346,
+          0.984
+        ],
+        "rho_bean": -0.002,
+        "rho_pumpkin": 0.12,
+        "rho_rocole": -0.071
+      }
+    },
+    "BioCLIP": {
+      "h1_sel_lulus_bootstrap": 12,
+      "h1_selisih_min": 11.413333333333334,
+      "h1_selisih_maks": 14.094545545361258,
+      "kontras": {
+        "H1 masker SAM vs kontrol acak": [
+          12.86,
+          12.21,
+          13.54,
+          0.009
+        ],
+        "Masker SAM vs asli": [
+          -6.58,
+          -7.24,
+          -5.95,
+          0.0
+        ],
+        "F1 masker diperlebar vs asli": [
+          -5.9,
+          -6.49,
+          -5.31,
+          0.0
+        ],
+        "F1 masker diperlebar vs masker SAM": [
+          0.68,
+          0.22,
+          1.13,
+          0.012
+        ],
+        "F1 masker diperlebar vs kontrol acak": [
+          7.54,
+          6.9,
+          8.19,
+          0.009
+        ],
+        "F2 isian warna PlantVillage vs isian abu-abu": [
+          -0.93,
+          -1.14,
+          -0.72,
+          0.0
+        ],
+        "F2 isian PlantVillage vs kontrol acak": [
+          11.93,
+          11.29,
+          12.59,
+          0.009
+        ],
+        "F3 latar kabur vs asli": [
+          -5.44,
+          -6.05,
+          -4.83,
+          0.0
+        ],
+        "F3 latar kabur vs kontrol acak": [
+          13.01,
+          12.3,
+          13.67,
+          0.009
+        ],
+        "F4 latar saja vs peluang 1/N": [
+          31.25,
+          30.59,
+          31.89,
+          0.009
+        ],
+        "F4 latar saja vs masker SAM": [
+          -17.02,
+          -17.9,
+          -16.18,
+          0.0
+        ],
+        "F5 potong ke daun vs asli": [
+          0.36,
+          0.11,
+          0.61,
+          0.012
+        ],
+        "Cahaya luminansi vs asli": [
+          -0.42,
+          -0.65,
+          -0.18,
+          0.009
+        ],
+        "Cahaya CLAHE vs asli": [
+          -4.63,
+          -5.16,
+          -4.08,
+          0.0
+        ],
+        "Potong tengah 70% vs asli": [
+          0.65,
+          0.18,
+          1.1,
+          0.012
+        ],
+        "Perkecil 70% vs asli": [
+          -2.3,
+          -2.78,
+          -1.81,
+          0.0
+        ]
+      },
+      "spearman_luas_daun": {
+        "backbone": "BioCLIP",
+        "spearman_rho": 0.17737499442740778,
+        "p": 5.601167203608657e-35
+      },
+      "hijau_latar": {
+        "backbone": "BioCLIP",
+        "n_gambar": 4528,
+        "rho_hijau_vs_rugi_masker": 0.046933924328173775,
+        "p1": 0.00158272305075628,
+        "rho_hijau_vs_info_latar_saja": 0.05434348032673487,
+        "p2": 0.0002537064344858348,
+        "koef_hijau_rugi_masker_per_0.1": [
+          -0.946,
+          -1.329,
+          -0.582
+        ],
+        "koef_hijau_info_latar_saja_per_0.1": [
+          1.137,
+          0.819,
+          1.465
+        ],
+        "rho_bean": -0.056,
+        "rho_pumpkin": 0.069,
+        "rho_rocole": -0.05
+      }
+    }
+  }
+}

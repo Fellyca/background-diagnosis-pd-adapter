@@ -1,0 +1,4 @@
+backbone,n_gambar_penuh,n_gambar_valid,selisih_maks_vs_notebook1
+ViT-L/14,4765,4528,0.0
+ViT-B/16,4765,4528,0.0
+BioCLIP,4765,4528,0.0

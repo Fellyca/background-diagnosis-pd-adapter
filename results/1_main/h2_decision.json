@@ -1,0 +1,132 @@
+{
+  "H1_bertahan": true,
+  "per_backbone": {
+    "ViT-L/14": {
+      "sel_lulus": 12,
+      "dari": 12,
+      "arah": 1.0,
+      "bertahan": true,
+      "k5": [
+        [
+          5,
+          10.41,
+          true
+        ],
+        [
+          11,
+          12.98,
+          true
+        ]
+      ]
+    },
+    "ViT-B/16": {
+      "sel_lulus": 12,
+      "dari": 12,
+      "arah": 1.0,
+      "bertahan": true,
+      "k5": [
+        [
+          5,
+          12.11,
+          true
+        ],
+        [
+          11,
+          14.19,
+          true
+        ]
+      ]
+    },
+    "BioCLIP": {
+      "sel_lulus": 12,
+      "dari": 12,
+      "arah": 1.0,
+      "bertahan": true,
+      "k5": [
+        [
+          5,
+          12.63,
+          true
+        ],
+        [
+          11,
+          14.09,
+          true
+        ]
+      ]
+    }
+  },
+  "segmenter_utama": "sam",
+  "segmenter_menurut_aturan": "sam",
+  "iou_segmenter_utama": {
+    "bean": 0.647,
+    "pumpkin": 0.852,
+    "rocole": 0.726
+  },
+  "dataset_tidak_konklusif": [
+    "bean"
+  ],
+  "sensitivitas_segmenter": [
+    {
+      "backbone": "ViT-L/14",
+      "segmenter": "hsv",
+      "sel_lulus": 10
+    },
+    {
+      "backbone": "ViT-L/14",
+      "segmenter": "hsv_dilate",
+      "sel_lulus": 10
+    },
+    {
+      "backbone": "ViT-L/14",
+      "segmenter": "grabcut",
+      "sel_lulus": 12
+    },
+    {
+      "backbone": "ViT-L/14",
+      "segmenter": "sam",
+      "sel_lulus": 12
+    },
+    {
+      "backbone": "ViT-B/16",
+      "segmenter": "hsv",
+      "sel_lulus": 12
+    },
+    {
+      "backbone": "ViT-B/16",
+      "segmenter": "hsv_dilate",
+      "sel_lulus": 9
+    },
+    {
+      "backbone": "ViT-B/16",
+      "segmenter": "grabcut",
+      "sel_lulus": 12
+    },
+    {
+      "backbone": "ViT-B/16",
+      "segmenter": "sam",
+      "sel_lulus": 12
+    },
+    {
+      "backbone": "BioCLIP",
+      "segmenter": "hsv",
+      "sel_lulus": 0
+    },
+    {
+      "backbone": "BioCLIP",
+      "segmenter": "hsv_dilate",
+      "sel_lulus": 0
+    },
+    {
+      "backbone": "BioCLIP",
+      "segmenter": "grabcut",
+      "sel_lulus": 12
+    },
+    {
+      "backbone": "BioCLIP",
+      "segmenter": "sam",
+      "sel_lulus": 12
+    }
+  ],
+  "catatan": "BioCLIP adalah replikasi, bukan penentu H1. Segmenter lain hanya sensitivitas."
+}

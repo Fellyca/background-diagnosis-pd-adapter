@@ -1,0 +1,4 @@
+backbone,spearman_rho,p
+ViT-L/14,0.0894,0.0
+ViT-B/16,0.1493,0.0
+BioCLIP,0.1774,0.0

@@ -1,0 +1,49 @@
+backbone,kontras,selisih_bawaan,selisih_hpo,ci_hpo,p_holm_hpo
+ViT-L/14,H1 masker SAM vs kontrol acak,11.6321,11.8779,11.22 sampai 12.62,0.009
+ViT-L/14,Masker SAM vs asli,-8.0044,-7.6911,-8.30 sampai -7.06,0.0
+ViT-L/14,F1 masker diperlebar vs asli,-6.6671,-6.3672,-6.91 sampai -5.80,0.0
+ViT-L/14,F1 masker diperlebar vs masker SAM,1.3374,1.3239,0.89 sampai 1.76,0.009
+ViT-L/14,F1 masker diperlebar vs kontrol acak,6.2667,8.2749,7.63 sampai 8.95,0.009
+ViT-L/14,F2 isian warna PlantVillage vs isian abu-abu,-0.0042,0.1254,-0.01 sampai 0.26,0.1439
+ViT-L/14,F2 isian PlantVillage vs kontrol acak,11.4663,12.0454,11.37 sampai 12.77,0.009
+ViT-L/14,F3 latar kabur vs asli,-7.0711,-6.0307,-6.59 sampai -5.44,0.0
+ViT-L/14,F3 latar kabur vs kontrol acak,12.3864,13.2911,12.65 sampai 14.01,0.009
+ViT-L/14,F4 latar saja vs peluang 1/N,34.816,30.4099,29.86 sampai 30.99,0.009
+ViT-L/14,F4 latar saja vs masker SAM,-18.0182,-18.7926,-19.65 sampai -18.02,0.0
+ViT-L/14,F5 potong ke daun vs asli,-0.029,-0.0153,-0.28 sampai 0.25,0.9425
+ViT-L/14,Cahaya luminansi vs asli,-0.6817,-0.7754,-0.99 sampai -0.56,0.0
+ViT-L/14,Cahaya CLAHE vs asli,-2.8749,-3.156,-3.65 sampai -2.65,0.0
+ViT-L/14,Potong tengah 70% vs asli,-0.6676,-0.5443,-0.99 sampai -0.09,0.021
+ViT-L/14,Perkecil 70% vs asli,-2.3575,-2.491,-2.95 sampai -2.05,0.0
+ViT-B/16,H1 masker SAM vs kontrol acak,12.7574,14.1814,13.49 sampai 14.85,0.008
+ViT-B/16,Masker SAM vs asli,-8.9886,-7.8079,-8.43 sampai -7.20,0.0
+ViT-B/16,F1 masker diperlebar vs asli,-9.249,-8.1368,-8.72 sampai -7.56,0.0
+ViT-B/16,F1 masker diperlebar vs masker SAM,-0.2604,-0.3289,-0.78 sampai 0.11,0.2819
+ViT-B/16,F1 masker diperlebar vs kontrol acak,7.7825,9.7993,9.17 sampai 10.43,0.008
+ViT-B/16,F2 isian warna PlantVillage vs isian abu-abu,0.1485,0.0136,-0.12 sampai 0.15,0.8666
+ViT-B/16,F2 isian PlantVillage vs kontrol acak,13.8113,15.225,14.52 sampai 15.90,0.008
+ViT-B/16,F3 latar kabur vs asli,-9.7429,-8.7447,-9.37 sampai -8.11,0.0
+ViT-B/16,F3 latar kabur vs kontrol acak,10.5417,11.8171,11.17 sampai 12.46,0.008
+ViT-B/16,F4 latar saja vs peluang 1/N,34.4042,31.8307,31.25 sampai 32.44,0.008
+ViT-B/16,F4 latar saja vs masker SAM,-15.7578,-17.0644,-17.87 sampai -16.29,0.0
+ViT-B/16,F5 potong ke daun vs asli,-0.3589,-0.5564,-0.83 sampai -0.27,0.0
+ViT-B/16,Cahaya luminansi vs asli,-1.3431,-1.0871,-1.29 sampai -0.88,0.0
+ViT-B/16,Cahaya CLAHE vs asli,-4.6483,-4.4853,-4.95 sampai -4.03,0.0
+ViT-B/16,Potong tengah 70% vs asli,-0.5807,-0.8261,-1.28 sampai -0.38,0.008
+ViT-B/16,Perkecil 70% vs asli,-3.6651,-3.7746,-4.22 sampai -3.31,0.0
+BioCLIP,H1 masker SAM vs kontrol acak,12.8557,12.3724,11.76 sampai 12.98,0.009
+BioCLIP,Masker SAM vs asli,-6.5767,-8.9988,-9.61 sampai -8.38,0.0
+BioCLIP,F1 masker diperlebar vs asli,-5.8972,-7.844,-8.40 sampai -7.29,0.0
+BioCLIP,F1 masker diperlebar vs masker SAM,0.6794,1.1547,0.74 sampai 1.59,0.009
+BioCLIP,F1 masker diperlebar vs kontrol acak,7.5393,6.6849,6.11 sampai 7.28,0.009
+BioCLIP,F2 isian warna PlantVillage vs isian abu-abu,-0.9297,-0.9793,-1.18 sampai -0.78,0.0
+BioCLIP,F2 isian PlantVillage vs kontrol acak,11.9272,11.5636,10.99 sampai 12.15,0.009
+BioCLIP,F3 latar kabur vs asli,-5.4358,-6.2106,-6.79 sampai -5.63,0.0
+BioCLIP,F3 latar kabur vs kontrol acak,13.0051,14.0728,13.46 sampai 14.70,0.009
+BioCLIP,F4 latar saja vs peluang 1/N,31.2522,31.6504,31.09 sampai 32.25,0.009
+BioCLIP,F4 latar saja vs masker SAM,-17.0246,-15.4411,-16.23 sampai -14.73,0.0
+BioCLIP,F5 potong ke daun vs asli,0.3606,0.2,-0.02 sampai 0.41,0.1499
+BioCLIP,Cahaya luminansi vs asli,-0.4214,-0.2096,-0.43 sampai 0.03,0.1499
+BioCLIP,Cahaya CLAHE vs asli,-4.6332,-5.4644,-5.98 sampai -4.95,0.0
+BioCLIP,Potong tengah 70% vs asli,0.6479,0.4387,0.02 sampai 0.87,0.1169
+BioCLIP,Perkecil 70% vs asli,-2.3038,-1.6813,-2.15 sampai -1.22,0.0

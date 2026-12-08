@@ -1,0 +1,97 @@
+subset,backbone,metode,kontras,selisih,ci_lo,ci_hi,p_dua_arah,n_gambar,p_holm
+penuh,ViT-L/14,pdadapter,H1 masker SAM vs kontrol acak,11.6321,10.9854,12.3091,0.001,4765,0.009
+penuh,ViT-L/14,pdadapter,Masker SAM vs asli,-8.0044,-8.5885,-7.3687,0.0,4765,0.0
+penuh,ViT-L/14,pdadapter,F1 masker diperlebar vs asli,-6.6671,-7.1954,-6.1151,0.0,4765,0.0
+penuh,ViT-L/14,pdadapter,F1 masker diperlebar vs masker SAM,1.3374,0.9219,1.7538,0.001,4765,0.009
+penuh,ViT-L/14,pdadapter,F1 masker diperlebar vs kontrol acak,6.2667,5.6855,6.9071,0.001,4765,0.009
+penuh,ViT-L/14,pdadapter,F2 isian warna PlantVillage vs isian abu-abu,-0.0042,-0.1267,0.1208,0.9715,4765,1.0
+penuh,ViT-L/14,pdadapter,F2 isian PlantVillage vs kontrol acak,11.4663,10.7945,12.1338,0.001,4765,0.009
+penuh,ViT-L/14,pdadapter,F3 latar kabur vs asli,-7.0711,-7.6509,-6.4839,0.0,4765,0.0
+penuh,ViT-L/14,pdadapter,F3 latar kabur vs kontrol acak,12.3864,11.732,13.0911,0.001,4765,0.009
+penuh,ViT-L/14,pdadapter,F4 latar saja vs peluang 1/N,34.816,34.2246,35.4342,0.001,4765,0.009
+penuh,ViT-L/14,pdadapter,F4 latar saja vs masker SAM,-18.0182,-18.8421,-17.2167,0.0,4765,0.0
+penuh,ViT-L/14,pdadapter,F5 potong ke daun vs asli,-0.029,-0.2818,0.2084,0.8646,4765,1.0
+penuh,ViT-L/14,pdadapter,Cahaya luminansi vs asli,-0.6817,-0.8932,-0.4836,0.0,4765,0.0
+penuh,ViT-L/14,pdadapter,Cahaya CLAHE vs asli,-2.8749,-3.3166,-2.4099,0.0,4765,0.0
+penuh,ViT-L/14,pdadapter,Potong tengah 70% vs asli,-0.6676,-1.1014,-0.2607,0.004,4765,0.012
+penuh,ViT-L/14,pdadapter,Perkecil 70% vs asli,-2.3575,-2.7725,-1.9537,0.0,4765,0.0
+masker_valid,ViT-L/14,pdadapter,H1 masker SAM vs kontrol acak,12.0386,11.3583,12.7438,0.001,4528,0.009
+masker_valid,ViT-L/14,pdadapter,Masker SAM vs asli,-7.7447,-8.3832,-7.1145,0.0,4528,0.0
+masker_valid,ViT-L/14,pdadapter,F1 masker diperlebar vs asli,-6.5211,-7.1312,-5.9265,0.0,4528,0.0
+masker_valid,ViT-L/14,pdadapter,F1 masker diperlebar vs masker SAM,1.2236,0.7962,1.6544,0.001,4528,0.009
+masker_valid,ViT-L/14,pdadapter,F1 masker diperlebar vs kontrol acak,6.4536,5.8111,7.0764,0.001,4528,0.009
+masker_valid,ViT-L/14,pdadapter,F2 isian warna PlantVillage vs isian abu-abu,0.0015,-0.1326,0.1286,0.9615,4528,1.0
+masker_valid,ViT-L/14,pdadapter,F2 isian PlantVillage vs kontrol acak,11.8285,11.139,12.4651,0.001,4528,0.009
+masker_valid,ViT-L/14,pdadapter,F3 latar kabur vs asli,-6.8305,-7.4421,-6.2356,0.0,4528,0.0
+masker_valid,ViT-L/14,pdadapter,F3 latar kabur vs kontrol acak,12.6547,11.9368,13.3555,0.001,4528,0.009
+masker_valid,ViT-L/14,pdadapter,F4 latar saja vs peluang 1/N,34.8965,34.1998,35.5447,0.001,4528,0.009
+masker_valid,ViT-L/14,pdadapter,F4 latar saja vs masker SAM,-18.302,-19.1804,-17.4697,0.0,4528,0.0
+masker_valid,ViT-L/14,pdadapter,F5 potong ke daun vs asli,-0.0328,-0.2933,0.2183,0.7766,4528,1.0
+masker_valid,ViT-L/14,pdadapter,Cahaya luminansi vs asli,-0.6858,-0.8975,-0.4815,0.0,4528,0.0
+masker_valid,ViT-L/14,pdadapter,Cahaya CLAHE vs asli,-2.8468,-3.3198,-2.3905,0.0,4528,0.0
+masker_valid,ViT-L/14,pdadapter,Potong tengah 70% vs asli,-0.6351,-1.0742,-0.2088,0.005,4528,0.015
+masker_valid,ViT-L/14,pdadapter,Perkecil 70% vs asli,-2.3257,-2.741,-1.9103,0.0,4528,0.0
+penuh,ViT-B/16,pdadapter,H1 masker SAM vs kontrol acak,12.7574,12.092,13.4206,0.001,4765,0.009
+penuh,ViT-B/16,pdadapter,Masker SAM vs asli,-8.9886,-9.6148,-8.3796,0.0,4765,0.0
+penuh,ViT-B/16,pdadapter,F1 masker diperlebar vs asli,-9.249,-9.8378,-8.6577,0.0,4765,0.0
+penuh,ViT-B/16,pdadapter,F1 masker diperlebar vs masker SAM,-0.2604,-0.6928,0.1493,0.2339,4765,0.2339
+penuh,ViT-B/16,pdadapter,F1 masker diperlebar vs kontrol acak,7.7825,7.1823,8.4285,0.001,4765,0.009
+penuh,ViT-B/16,pdadapter,F2 isian warna PlantVillage vs isian abu-abu,0.1485,0.019,0.2755,0.023,4765,0.046
+penuh,ViT-B/16,pdadapter,F2 isian PlantVillage vs kontrol acak,13.8113,13.1205,14.4543,0.001,4765,0.009
+penuh,ViT-B/16,pdadapter,F3 latar kabur vs asli,-9.7429,-10.3654,-9.1387,0.0,4765,0.0
+penuh,ViT-B/16,pdadapter,F3 latar kabur vs kontrol acak,10.5417,9.9159,11.1835,0.001,4765,0.009
+penuh,ViT-B/16,pdadapter,F4 latar saja vs peluang 1/N,34.4042,33.8096,35.0521,0.001,4765,0.009
+penuh,ViT-B/16,pdadapter,F4 latar saja vs masker SAM,-15.7578,-16.6087,-14.995,0.0,4765,0.0
+penuh,ViT-B/16,pdadapter,F5 potong ke daun vs asli,-0.3589,-0.6251,-0.0818,0.013,4765,0.039
+penuh,ViT-B/16,pdadapter,Cahaya luminansi vs asli,-1.3431,-1.5652,-1.118,0.0,4765,0.0
+penuh,ViT-B/16,pdadapter,Cahaya CLAHE vs asli,-4.6483,-5.0956,-4.2061,0.0,4765,0.0
+penuh,ViT-B/16,pdadapter,Potong tengah 70% vs asli,-0.5807,-1.0206,-0.1693,0.008,4765,0.032
+penuh,ViT-B/16,pdadapter,Perkecil 70% vs asli,-3.6651,-4.1133,-3.2295,0.0,4765,0.0
+masker_valid,ViT-B/16,pdadapter,H1 masker SAM vs kontrol acak,13.2308,12.574,13.9365,0.001,4528,0.009
+masker_valid,ViT-B/16,pdadapter,Masker SAM vs asli,-8.6821,-9.3511,-8.067,0.0,4528,0.0
+masker_valid,ViT-B/16,pdadapter,F1 masker diperlebar vs asli,-9.0898,-9.6946,-8.5272,0.0,4528,0.0
+masker_valid,ViT-B/16,pdadapter,F1 masker diperlebar vs masker SAM,-0.4077,-0.8466,0.0665,0.089,4528,0.089
+masker_valid,ViT-B/16,pdadapter,F1 masker diperlebar vs kontrol acak,8.1124,7.452,8.7536,0.001,4528,0.009
+masker_valid,ViT-B/16,pdadapter,F2 isian warna PlantVillage vs isian abu-abu,0.1607,0.0332,0.2888,0.013,4528,0.052
+masker_valid,ViT-B/16,pdadapter,F2 isian PlantVillage vs kontrol acak,14.2779,13.5781,14.9533,0.001,4528,0.009
+masker_valid,ViT-B/16,pdadapter,F3 latar kabur vs asli,-9.4092,-10.0421,-8.8033,0.0,4528,0.0
+masker_valid,ViT-B/16,pdadapter,F3 latar kabur vs kontrol acak,10.8492,10.2086,11.4803,0.001,4528,0.009
+masker_valid,ViT-B/16,pdadapter,F4 latar saja vs peluang 1/N,34.5025,33.8102,35.1282,0.001,4528,0.009
+masker_valid,ViT-B/16,pdadapter,F4 latar saja vs masker SAM,-16.0305,-16.8819,-15.1816,0.0,4528,0.0
+masker_valid,ViT-B/16,pdadapter,F5 potong ke daun vs asli,-0.3657,-0.6403,-0.0726,0.017,4528,0.052
+masker_valid,ViT-B/16,pdadapter,Cahaya luminansi vs asli,-1.3467,-1.5791,-1.135,0.0,4528,0.0
+masker_valid,ViT-B/16,pdadapter,Cahaya CLAHE vs asli,-4.6415,-5.1261,-4.1921,0.0,4528,0.0
+masker_valid,ViT-B/16,pdadapter,Potong tengah 70% vs asli,-0.552,-0.9824,-0.0883,0.016,4528,0.052
+masker_valid,ViT-B/16,pdadapter,Perkecil 70% vs asli,-3.6231,-4.0634,-3.1977,0.0,4528,0.0
+penuh,BioCLIP,pdadapter,H1 masker SAM vs kontrol acak,12.8557,12.2126,13.5385,0.001,4765,0.009
+penuh,BioCLIP,pdadapter,Masker SAM vs asli,-6.5767,-7.2419,-5.9456,0.0,4765,0.0
+penuh,BioCLIP,pdadapter,F1 masker diperlebar vs asli,-5.8972,-6.4932,-5.3082,0.0,4765,0.0
+penuh,BioCLIP,pdadapter,F1 masker diperlebar vs masker SAM,0.6794,0.2196,1.1345,0.004,4765,0.012
+penuh,BioCLIP,pdadapter,F1 masker diperlebar vs kontrol acak,7.5393,6.8996,8.1882,0.001,4765,0.009
+penuh,BioCLIP,pdadapter,F2 isian warna PlantVillage vs isian abu-abu,-0.9297,-1.14,-0.7216,0.0,4765,0.0
+penuh,BioCLIP,pdadapter,F2 isian PlantVillage vs kontrol acak,11.9272,11.2853,12.5934,0.001,4765,0.009
+penuh,BioCLIP,pdadapter,F3 latar kabur vs asli,-5.4358,-6.0462,-4.8304,0.0,4765,0.0
+penuh,BioCLIP,pdadapter,F3 latar kabur vs kontrol acak,13.0051,12.3043,13.6707,0.001,4765,0.009
+penuh,BioCLIP,pdadapter,F4 latar saja vs peluang 1/N,31.2522,30.5869,31.8919,0.001,4765,0.009
+penuh,BioCLIP,pdadapter,F4 latar saja vs masker SAM,-17.0246,-17.9027,-16.1786,0.0,4765,0.0
+penuh,BioCLIP,pdadapter,F5 potong ke daun vs asli,0.3606,0.1146,0.6149,0.004,4765,0.012
+penuh,BioCLIP,pdadapter,Cahaya luminansi vs asli,-0.4214,-0.6507,-0.177,0.002,4765,0.009
+penuh,BioCLIP,pdadapter,Cahaya CLAHE vs asli,-4.6332,-5.1551,-4.0848,0.0,4765,0.0
+penuh,BioCLIP,pdadapter,Potong tengah 70% vs asli,0.6479,0.1783,1.0967,0.012,4765,0.012
+penuh,BioCLIP,pdadapter,Perkecil 70% vs asli,-2.3038,-2.7786,-1.8096,0.0,4765,0.0
+masker_valid,BioCLIP,pdadapter,H1 masker SAM vs kontrol acak,13.1535,12.4737,13.8478,0.001,4528,0.008
+masker_valid,BioCLIP,pdadapter,Masker SAM vs asli,-6.5022,-7.2001,-5.8557,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,F1 masker diperlebar vs asli,-5.7502,-6.3893,-5.1225,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,F1 masker diperlebar vs masker SAM,0.7519,0.2823,1.2198,0.002,4528,0.008
+masker_valid,BioCLIP,pdadapter,F1 masker diperlebar vs kontrol acak,7.8509,7.1517,8.4989,0.001,4528,0.008
+masker_valid,BioCLIP,pdadapter,F2 isian warna PlantVillage vs isian abu-abu,-0.9606,-1.1708,-0.7605,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,F2 isian PlantVillage vs kontrol acak,12.1936,11.5366,12.8366,0.001,4528,0.008
+masker_valid,BioCLIP,pdadapter,F3 latar kabur vs asli,-5.3965,-6.0273,-4.7825,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,F3 latar kabur vs kontrol acak,13.1961,12.4563,13.8859,0.001,4528,0.008
+masker_valid,BioCLIP,pdadapter,F4 latar saja vs peluang 1/N,31.2405,30.5837,31.933,0.001,4528,0.008
+masker_valid,BioCLIP,pdadapter,F4 latar saja vs masker SAM,-17.3881,-18.1925,-16.5316,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,F5 potong ke daun vs asli,0.3849,0.1148,0.6522,0.005,4528,0.01
+masker_valid,BioCLIP,pdadapter,Cahaya luminansi vs asli,-0.4862,-0.7425,-0.2401,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,Cahaya CLAHE vs asli,-4.7187,-5.2622,-4.1993,0.0,4528,0.0
+masker_valid,BioCLIP,pdadapter,Potong tengah 70% vs asli,0.7019,0.2003,1.1653,0.005,4528,0.01
+masker_valid,BioCLIP,pdadapter,Perkecil 70% vs asli,-2.3013,-2.8098,-1.8382,0.0,4528,0.0

@@ -1,0 +1,7 @@
+backbone,subset,latar_sam_vs_asli,latar_ci,faktor_lain_terbesar,selisih_faktor_lain,latar_terbesar,latar_terbesar_menurut_ci
+ViT-L/14,penuh,-8.0044,-8.59 sampai -7.37,Cahaya CLAHE vs asli,-2.8749,True,True
+ViT-L/14,masker_valid,-7.7447,-8.38 sampai -7.11,Cahaya CLAHE vs asli,-2.8468,True,True
+ViT-B/16,penuh,-8.9886,-9.61 sampai -8.38,Cahaya CLAHE vs asli,-4.6483,True,True
+ViT-B/16,masker_valid,-8.6821,-9.35 sampai -8.07,Cahaya CLAHE vs asli,-4.6415,True,True
+BioCLIP,penuh,-6.5767,-7.24 sampai -5.95,Cahaya CLAHE vs asli,-4.6332,True,True
+BioCLIP,masker_valid,-6.5022,-7.20 sampai -5.86,Cahaya CLAHE vs asli,-4.7187,True,True

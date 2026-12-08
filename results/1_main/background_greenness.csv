@@ -1,0 +1,13 @@
+backbone,kuartil_hijau,hijau_latar,selisih_masker_vs_asli,latar_saja_di_atas_peluang,n_gambar
+ViT-L/14,1,0.00 sampai 0.45,-8.6279,35.8382,1132
+ViT-L/14,2,0.45 sampai 0.66,-6.939,36.8498,1132
+ViT-L/14,3,0.66 sampai 0.84,-7.7929,35.4594,1132
+ViT-L/14,4,0.84 sampai 1.00,-5.6267,33.3588,1132
+ViT-B/16,1,0.00 sampai 0.45,-10.408,36.0465,1132
+ViT-B/16,2,0.45 sampai 0.66,-9.2967,34.5497,1132
+ViT-B/16,3,0.66 sampai 0.84,-7.9157,33.1603,1132
+ViT-B/16,4,0.84 sampai 1.00,-5.7879,33.0435,1132
+BioCLIP,1,0.00 sampai 0.45,-6.473,29.6974,1132
+BioCLIP,2,0.45 sampai 0.66,-7.7578,31.6341,1132
+BioCLIP,3,0.66 sampai 0.84,-8.6979,32.7675,1132
+BioCLIP,4,0.84 sampai 1.00,-4.3455,31.4461,1132

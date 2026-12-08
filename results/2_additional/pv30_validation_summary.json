@@ -1,0 +1,13 @@
+{
+  "manifest": "annotations/plantvillage/manifest_30.csv",
+  "jumlah_baris_manifest": 30,
+  "jumlah_anotasi_valid": 30,
+  "jumlah_wajib": 30,
+  "iou_rata": 0.7274996980799817,
+  "iou_median": 0.7927271667049169,
+  "recall_daun_rata": 0.9688525809212769,
+  "presisi_daun_rata": 0.7416391249034603,
+  "kriteria_iou_min": 0.7,
+  "kriteria_recall_min": 0.9,
+  "lulus_kualitas_masker": true
+}

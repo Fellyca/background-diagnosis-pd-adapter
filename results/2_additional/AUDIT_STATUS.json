@@ -1,0 +1,42 @@
+{
+  "output_utama": "outputs/main_results",
+  "file_ada": {
+    "dose_control_summary.csv": true,
+    "dose_control_per_cell_ci95.csv": true,
+    "macro_f1_diseased_recall.csv": true,
+    "recall_per_class_k5n11.csv": true,
+    "consistency_with_main.json": true,
+    "pv30_mask_validation.csv": true,
+    "pv30_validation_summary.json": true,
+    "compute_cost.json": true,
+    "compute_cost_combined.json": true
+  },
+  "backbone": [
+    "ViT-L/14",
+    "ViT-B/16",
+    "BioCLIP"
+  ],
+  "konsistensi": {
+    "ViT-L/14": {
+      "kecocokan_prediksi_min": 1.0,
+      "kecocokan_prediksi_rata": 1.0,
+      "selisih_teks": 0.0
+    },
+    "ViT-B/16": {
+      "kecocokan_prediksi_min": 1.0,
+      "kecocokan_prediksi_rata": 1.0,
+      "selisih_teks": 0.0
+    },
+    "BioCLIP": {
+      "kecocokan_prediksi_min": 1.0,
+      "kecocokan_prediksi_rata": 1.0,
+      "selisih_teks": 0.0
+    }
+  },
+  "pv30_lulus": true,
+  "gambar": [
+    "dose_control_examples.png",
+    "dose_control.png"
+  ],
+  "lengkap": true
+}

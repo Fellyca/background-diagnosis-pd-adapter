@@ -1,0 +1,13 @@
+backbone,kuartil,fraksi_daun,selisih_masker_vs_asli,n_gambar
+ViT-L/14,1,0.00 sampai 0.26,-12.4306,1192
+ViT-L/14,2,0.26 sampai 0.37,-6.205,1192
+ViT-L/14,3,0.37 sampai 0.46,-6.2784,1192
+ViT-L/14,4,0.46 sampai 0.83,-5.3283,1192
+ViT-B/16,1,0.00 sampai 0.26,-14.59,1192
+ViT-B/16,2,0.26 sampai 0.37,-8.1922,1192
+ViT-B/16,3,0.37 sampai 0.46,-6.2401,1192
+ViT-B/16,4,0.46 sampai 0.83,-5.6125,1192
+BioCLIP,1,0.00 sampai 0.26,-14.4454,1192
+BioCLIP,2,0.26 sampai 0.37,-6.1506,1192
+BioCLIP,3,0.37 sampai 0.46,-3.8973,1192
+BioCLIP,4,0.46 sampai 0.83,-3.0876,1192

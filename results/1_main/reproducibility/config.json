@@ -1,0 +1,242 @@
+{
+  "konfigurasi": {
+    "NOTEBOOK": "utama",
+    "SMOKE": false,
+    "QUICK": false,
+    "OUT_BASE": "outputs",
+    "OUT": "outputs/main_results",
+    "T_START": 1793687645.7697403,
+    "SOURCE_ROOT": "data/plantvillage/color",
+    "ANNOT_DIR": "annotations/field_initial_version",
+    "PV30_DIR": "annotations/plantvillage",
+    "PV30_EXTRA": "annotations/plantvillage",
+    "PREV_MAIN": "",
+    "MAX_PER_CLASS_SOURCE": null,
+    "MAX_PER_CLASS_TARGET": null,
+    "CONFIRM_BACKBONES": [
+      "ViT-L/14",
+      "ViT-B/16"
+    ],
+    "CANDIDATES": [
+      "hsv",
+      "hsv_dilate",
+      "grabcut",
+      "sam"
+    ],
+    "PRIMARY_SEGMENTER": "sam",
+    "FOLLOW_SEG": "sam",
+    "BASE_VARIANTS": [
+      "original",
+      "illum_clahe",
+      "illum_lum",
+      "crop70",
+      "shrink70"
+    ],
+    "EXTRA_VARIANTS": [
+      "masked_samdil",
+      "randmask_samdil",
+      "masked_sam_pvbg",
+      "randmask_sam_pvbg",
+      "masked_sam_blur",
+      "randmask_sam_blur",
+      "bgonly_sam",
+      "leafcrop_sam"
+    ],
+    "DOSES": [
+      25,
+      50,
+      75
+    ],
+    "DOSE_VARIANTS": [
+      "bg25",
+      "any25",
+      "bg50",
+      "any50",
+      "bg75",
+      "any75"
+    ],
+    "LP_VARIANTS": [
+      "original",
+      "masked_sam",
+      "randmask_sam",
+      "masked_samdil",
+      "randmask_samdil"
+    ],
+    "DS_VARIANTS": [
+      "original",
+      "masked_sam",
+      "randmask_sam",
+      "masked_samdil",
+      "randmask_samdil",
+      "illum_lum",
+      "crop70",
+      "bgonly_sam",
+      "leafcrop_sam"
+    ],
+    "KS": [
+      1,
+      5,
+      10,
+      16
+    ],
+    "NS": [
+      5,
+      8,
+      11
+    ],
+    "N_EPISODES": 100,
+    "N_QUERY": 15,
+    "SEED": 7001,
+    "N_ANNOT": 30,
+    "DELTA_PTS": 2.0,
+    "FAIL_CELLS": 6,
+    "SEG_FAIL_LIMIT": 0.2,
+    "IOU_MIN": 0.7,
+    "ADAPTER_R": 256,
+    "ADAPTER_G": 64,
+    "DROPOUT": 0.2,
+    "ALPHA_LOSS": 0.7,
+    "TAU": 0.01,
+    "EPOCHS": 300,
+    "BATCH": 128,
+    "LR": 0.001,
+    "WEIGHT_DECAY": 0.01,
+    "PROTO_SEEDS": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "SOURCE_SHOTS": 16,
+    "N_TEST_PER_CLASS": 100,
+    "N_VAL_PER_CLASS": 100,
+    "N_AUG": 10,
+    "AUG_SEED": 31337,
+    "PAPER_REF_PV": 94.26,
+    "TIP_ALPHAS": [
+      1.0,
+      5.0
+    ],
+    "TIP_BETA": 5.5,
+    "DILATE_FRAC": 0.03,
+    "BLUR_FRAC": 0.03,
+    "N_BOOT": 2000,
+    "FWD_PER_CLASS": 50,
+    "FWD_THR": 18.0,
+    "FWD_VARIANTS": [
+      "pv_asli",
+      "pv_di_abu",
+      "pv_di_lapangan",
+      "pv_di_lapangan_kabur"
+    ],
+    "GRAY": 124,
+    "NUM_WORKERS": 4,
+    "IMG_BATCH": 8,
+    "ENC_CHUNK": 64,
+    "CACHE": "outputs/main_results/cache",
+    "FU_DIR": "outputs/main_results/hasil",
+    "FIG_DIR": "outputs/main_results/hasil/gambar",
+    "REPRO": "outputs/main_results/reproduksi",
+    "MASK_DIR": "outputs/main_results/masks",
+    "IMG_EXT": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".bmp"
+    ],
+    "CONTRASTS": [
+      [
+        "H1 masker SAM vs kontrol acak",
+        "masked_sam",
+        "randmask_sam"
+      ],
+      [
+        "Masker SAM vs asli",
+        "masked_sam",
+        "original"
+      ],
+      [
+        "F1 masker diperlebar vs asli",
+        "masked_samdil",
+        "original"
+      ],
+      [
+        "F1 masker diperlebar vs masker SAM",
+        "masked_samdil",
+        "masked_sam"
+      ],
+      [
+        "F1 masker diperlebar vs kontrol acak",
+        "masked_samdil",
+        "randmask_samdil"
+      ],
+      [
+        "F2 isian warna PlantVillage vs isian abu-abu",
+        "masked_sam_pvbg",
+        "masked_sam"
+      ],
+      [
+        "F2 isian PlantVillage vs kontrol acak",
+        "masked_sam_pvbg",
+        "randmask_sam_pvbg"
+      ],
+      [
+        "F3 latar kabur vs asli",
+        "masked_sam_blur",
+        "original"
+      ],
+      [
+        "F3 latar kabur vs kontrol acak",
+        "masked_sam_blur",
+        "randmask_sam_blur"
+      ],
+      [
+        "F4 latar saja vs peluang 1/N",
+        "bgonly_sam",
+        "__chance__"
+      ],
+      [
+        "F4 latar saja vs masker SAM",
+        "bgonly_sam",
+        "masked_sam"
+      ],
+      [
+        "F5 potong ke daun vs asli",
+        "leafcrop_sam",
+        "original"
+      ],
+      [
+        "Cahaya luminansi vs asli",
+        "illum_lum",
+        "original"
+      ],
+      [
+        "Cahaya CLAHE vs asli",
+        "illum_clahe",
+        "original"
+      ],
+      [
+        "Potong tengah 70% vs asli",
+        "crop70",
+        "original"
+      ],
+      [
+        "Perkecil 70% vs asli",
+        "shrink70",
+        "original"
+      ]
+    ],
+    "DEVICE": "cuda"
+  },
+  "versi": {
+    "python": "3.13.16",
+    "numpy": "2.1.3",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "sklearn": "1.6.1",
+    "cv2": "4.14.0",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3"
+  }
+}

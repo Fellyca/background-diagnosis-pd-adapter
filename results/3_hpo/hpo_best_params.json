@@ -1,0 +1,74 @@
+{
+  "ruang_pencarian": {
+    "pd_adapter": {
+      "lr": "log-uniform 1e-4 sampai 1e-2",
+      "weight_decay": "log-uniform 1e-5 sampai 1e-1",
+      "tau": "log-uniform 0,01 sampai 0,1",
+      "tetap_dari_paper": {
+        "r": 256,
+        "g": 64,
+        "dropout": 0.2,
+        "alpha_loss": 0.7,
+        "epoch": 300,
+        "batch": 128
+      },
+      "sampler": "TPE seed 2026",
+      "n_trial": 40,
+      "seed_per_trial": [
+        0,
+        1,
+        2
+      ],
+      "trial_pertama": "nilai bawaan (lr 1e-3, wd 1e-2, tau 0,01)",
+      "objektif": "akurasi validasi PlantVillage 38 kelas (3.741 gambar, terpisah dari latih dan uji)"
+    },
+    "data_lapangan_dipakai_untuk_tuning": false
+  },
+  "hasil": {
+    "ViT-L/14": {
+      "best_params": {
+        "lr": 0.008489352862037274,
+        "weight_decay": 0.005129066864083149,
+        "tau": 0.043916007864197366
+      },
+      "val_terbaik": 90.0650449968814,
+      "val_bawaan": 85.37824111200213,
+      "n_trial": 40,
+      "kepentingan_parameter": {
+        "lr": 0.7178,
+        "tau": 0.2171,
+        "weight_decay": 0.0651
+      }
+    },
+    "ViT-B/16": {
+      "best_params": {
+        "lr": 0.009950000661612515,
+        "weight_decay": 0.00015612552073788585,
+        "tau": 0.011784072906559149
+      },
+      "val_terbaik": 83.62291722355876,
+      "val_bawaan": 81.3597077430277,
+      "n_trial": 40,
+      "kepentingan_parameter": {
+        "weight_decay": 0.4844,
+        "lr": 0.4597,
+        "tau": 0.0559
+      }
+    },
+    "BioCLIP": {
+      "best_params": {
+        "lr": 0.0010938221412075406,
+        "weight_decay": 0.00013995206179113906,
+        "tau": 0.09907840140115326
+      },
+      "val_terbaik": 94.27960438385458,
+      "val_bawaan": 91.86492025305176,
+      "n_trial": 40,
+      "kepentingan_parameter": {
+        "lr": 0.6306,
+        "tau": 0.2773,
+        "weight_decay": 0.0921
+      }
+    }
+  }
+}
