@@ -122,9 +122,24 @@ def _crop_43(a, ar=4 / 3):
     return a[y:y + nh]
 
 
+GREY_FILL = 124  # grey fill used for the SAM mask and the other grey variants
+
+
+def _pv_fill(orig, masked, pv):
+    """Recolour the grey fill of the SAM-masked panel with the PlantVillage background colour (check F2)."""
+    grey = np.full(3, GREY_FILL, float)
+    num = np.abs(masked - orig).sum(2)
+    den = np.abs(grey - orig).sum(2) + 1e-6
+    alpha = np.clip(num / den, 0, 1)
+    flat = den < 15
+    alpha[flat] = np.abs(masked - grey).sum(2)[flat] < 12
+    return np.clip(masked + alpha[..., None] * (pv - grey), 0, 255).astype(np.uint8)
+
+
 def fig2_variants():
-    """Take the panels from results/1_main/figures/variant_examples.png and lay them out again."""
+    """Take the panels from results/1_main/figures/variant_examples.png, add the F2 panel and lay them out again."""
     src = np.array(Image.open(os.path.join(RESULTS, "1_main", "figures", "variant_examples.png")).convert("RGB"))
+    pv = np.array(pd.read_json(os.path.join(RESULTS, "1_main", "plantvillage_background_colour.json"), typ="series").values, float)
     not_white = np.abs(src.astype(int) - 255).sum(2) > 30
     rows = _runs(not_white.mean(1) > 0.3, 60)
     panel = []
@@ -135,21 +150,23 @@ def fig2_variants():
         for c0, c1 in cols:
             m = not_white[r0:r1, c0:c1]
             yy = np.where(m.mean(1) > 0.3)[0]; xx = np.where(m.mean(0) > 0.3)[0]
-            row.append(src[r0 + yy[0]:r0 + yy[-1] + 1, c0 + xx[0]:c0 + xx[-1] + 1])
-        panel.append(row)
+            tile = src[r0 + yy[0]:r0 + yy[-1] + 1, c0 + xx[0]:c0 + xx[-1] + 1]
+            row.append(np.array(Image.fromarray(_crop_43(tile)).resize((400, 300), Image.LANCZOS)).astype(float))
+        row.insert(4, _pv_fill(row[0], row[1], pv))
+        panel.append([t.astype(np.uint8) for t in row])
     titles = ["(a) Original", "(b) SAM mask", "(c) Random mask", "(d) Dilated mask\n(F1)",
-             "(e) Blurred\nbackground (F3)", "(f) Background\nonly (F4)", "(g) Crop to leaf\n(F5)"]
+              "(e) PlantVillage\nfill (F2)", "(f) Blurred\nbackground (F3)", "(g) Background\nonly (F4)",
+              "(h) Crop to leaf\n(F5)"]
     row_names = ["Bean", "Pumpkin", "RoCoLe"]
-    fig, axs = plt.subplots(len(panel), 7, figsize=(WIDTH_2COL, 2.62))
+    fig, axs = plt.subplots(len(panel), 8, figsize=(WIDTH_2COL, 2.33))
     for i in range(len(panel)):
-        for j in range(7):
+        for j in range(8):
             a = axs[i, j]
-            tile = Image.fromarray(_crop_43(panel[i][j])).resize((400, 300), Image.LANCZOS)
-            a.imshow(np.array(tile)); a.set_xticks([]); a.set_yticks([])
+            a.imshow(panel[i][j]); a.set_xticks([]); a.set_yticks([])
             for s in a.spines.values():
                 s.set_visible(False)
             if i == 0:
-                a.set_title(titles[j], fontsize=6.3, linespacing=1.1, va="bottom")
+                a.set_title(titles[j], fontsize=5.8, linespacing=1.1, va="bottom")
             if j == 0:
                 a.set_ylabel(row_names[i], fontsize=6.6)
     fig.subplots_adjust(wspace=0.04, hspace=0.06, left=0.03, right=1, top=0.86, bottom=0)

@@ -1,6 +1,6 @@
 # Controlled Diagnosis of the Lab-to-Field Accuracy Drop in Few-Shot CLIP Adaptation for Plant Disease Classification
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968884.svg)](https://doi.org/10.5281/zenodo.24968884)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968883.svg)](https://doi.org/10.5281/zenodo.24968883)
 
 Plant disease classifiers trained on laboratory images (PlantVillage) lose accuracy on field images.
 This repository contains a controlled experiment that measures how much **background**, **lighting** and **scale** each
@@ -175,8 +175,7 @@ and it corresponds to H2 in the manuscript and in this README. The most frequent
 
 ## Citation and license
 
-The archived version of this repository is available on Zenodo at https://doi.org/10.5281/zenodo.24968884 (v1.0.0).
-The DOI https://doi.org/10.5281/zenodo.24968883 always resolves to the latest version.
+The repository is archived on Zenodo. The DOI https://doi.org/10.5281/zenodo.24968883 covers all versions and always resolves to the latest one, and the first release (v1.0.0) is https://doi.org/10.5281/zenodo.24968884.
 The repository is released under the MIT License (see `LICENSE`).
 
 ## References
